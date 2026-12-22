@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4ff;
+    color: #222;
+}
+
+header {
+    background: #4b42a5;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.search-section {
+    text-align: center;
+    padding: 40px 20px;
+    background: #e5e2ff;
+}
+
+.search-section h2,
+.events-section h2,
+.registration-section h2 {
+    margin-bottom: 20px;
+}
+
+input,
+select {
+    padding: 13px;
+    width: 250px;
+    max-width: 100%;
+    margin: 8px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+}
+
+button {
+    padding: 13px 22px;
+    background: #4b42a5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #302879;
+}
+
+.events-section {
+    padding: 35px 20px;
+    text-align: center;
+}
+
+#eventList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.event-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.event-card h3 {
+    color: #4b42a5;
+    margin-bottom: 15px;
+}
+
+.event-card p {
+    margin: 10px 0;
+}
+
+.registration-section {
+    background: #e5e2ff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#studentForm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#studentForm input,
+#studentForm select {
+    width: 300px;
+}
+
+#registrationMessage {
+    margin-top: 20px;
+    line-height: 1.8;
+}
+
+footer {
+    background: #4b42a5;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    #studentForm input,
+    #studentForm select {
+        width: 90%;
+    }
+}

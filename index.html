@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusConnect</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎓 CampusConnect</h1>
+        <p>Discover College Events in One Place!</p>
+    </header>
+
+    <main>
+
+        <!-- SEARCH SECTION -->
+        <section class="search-section">
+
+            <h2>Find Your Events</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search events, category or city..."
+            >
+
+            <button type="button" onclick="searchEvents()">
+                Search
+            </button>
+
+            <br><br>
+
+            <select id="categoryFilter">
+                <option value="">All Categories</option>
+                <option value="Coding">Coding</option>
+                <option value="AI">AI</option>
+                <option value="Paper Presentation">Paper Presentation</option>
+                <option value="Cultural">Cultural</option>
+            </select>
+
+            <select id="budgetFilter">
+                <option value="">All Budgets</option>
+                <option value="Free">Free</option>
+                <option value="₹100">₹100</option>
+                <option value="₹200">₹200</option>
+            </select>
+
+            <select id="locationFilter">
+                <option value="">All Locations</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Coimbatore">Coimbatore</option>
+                <option value="Madurai">Madurai</option>
+                <option value="Trichy">Trichy</option>
+            </select>
+
+        </section>
+
+        <!-- EVENTS SECTION -->
+        <section class="events-section">
+
+            <h2>Upcoming Events</h2>
+
+            <div id="eventList"></div>
+
+        </section>
+
+        <!-- REGISTRATION SECTION -->
+        <section class="registration-section" id="registrationForm">
+
+            <h2>📝 Student Registration</h2>
+
+            <form id="studentForm">
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter Student Name"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="collegeName"
+                    placeholder="Enter College Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="studentEmail"
+                    placeholder="Enter Email Address"
+                    required
+                >
+
+                <select id="selectedEvent" required>
+                    <option value="">Select an Event</option>
+                    <option value="Web Development Workshop">Web Development Workshop</option>
+                    <option value="AI Hackathon">AI Hackathon</option>
+                    <option value="Paper Presentation">Paper Presentation</option>
+                    <option value="Dance Competition">Dance Competition</option>
+                </select>
+
+                <button type="submit">
+                    Submit Registration
+                </button>
+
+            </form>
+
+            <p id="registrationMessage"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 CampusConnect | Discover. Participate. Connect.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
